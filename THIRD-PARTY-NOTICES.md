@@ -27,7 +27,7 @@ Google Fonts; no requests to Google are made at runtime):
 
 The licence texts are also included as `fonts/OFL-IBMPlexSans.txt` and `fonts/OFL-Oswald.txt`.
 
-Images: game graphics were created with Grok (xAI) – "Created with Grok".
+Images: all game graphics © 2026 Stop60.
 
 Online services: anonymous, cookie-free visit statistics via GoatCounter (goatcounter.com);
 the `count.js` script is served from this site, not from gc.zgo.at. Online leaderboard: Supabase
